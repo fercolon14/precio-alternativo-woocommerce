@@ -1,0 +1,23 @@
+msgid "Configurar"
+msgstr "Configurar"
+
+msgid "Configuración de Precio Alternativo"
+msgstr "Configuración de Precio Alternativo"
+
+msgid "Porcentaje de Descuento:"
+msgstr "Porcentaje de Descuento:"
+
+msgid "Cantidad de Cuotas:"
+msgstr "Cantidad de Cuotas:"
+
+msgid "Guardar Configuración"
+msgstr "Guardar Configuración"
+
+msgid "Idioma"
+msgstr "Idioma"
+
+msgid "Español"
+msgstr "Español"
+
+msgid "Inglés"
+msgstr "Inglés"
